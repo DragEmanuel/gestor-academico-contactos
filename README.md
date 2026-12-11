@@ -19,6 +19,24 @@ materia de Bases de Datos Avanzadas.
 - JavaScript y jQuery
 - FPDF
 
+## Capturas de pantalla
+
+### Inicio de sesión
+
+![Pantalla de inicio de sesión](docs/capturas/login.png)
+
+### Página principal
+
+![Agenda de contactos](docs/capturas/inicio.png)
+
+### Modificación de contactos
+
+![Formulario para modificar un contacto](docs/capturas/modificacion.png)
+
+### Exportación a PDF
+
+![Reporte de contactos en PDF](docs/capturas/exportacion_pdf.png)
+
 ## Instalación local
 
 1. Copia el proyecto dentro de `htdocs` (por ejemplo, `htdocs/app2`).
