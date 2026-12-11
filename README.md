@@ -1,6 +1,6 @@
 # Gestor académico de contactos
 
-Aplicación CRUD desarrollada originalmente como proyecto académico en 2023 para la
+Aplicación CRUD desarrollada originalmente como proyecto académico para la
 materia de Bases de Datos Avanzadas.
 
 ## Funciones
@@ -27,7 +27,7 @@ materia de Bases de Datos Avanzadas.
 
 ### Página principal
 
-![Agenda de contactos](docs/capturas/inicio.png)
+![Inicio](docs/capturas/inicio.png)
 
 ### Modificación de contactos
 
